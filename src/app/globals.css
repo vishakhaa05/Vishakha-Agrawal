@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0C0F14;
+  --bg-elevated: #131822;
+  --bg-card: #19202D;
+  --ink-ivory: #F4F1EA;
+  --ink-muted: #98A2B3;
+  --accent-lavender: #DCD9F5;
+  --accent-sage: #A6B5A5;
+  --border-dark: #232B3A;
+}
+
+@theme inline {
+  --color-obsidian: #0C0F14;
+  --color-elevated: #131822;
+  --color-card: #19202D;
+  --color-ivory: #F4F1EA;
+  --color-muted: #98A2B3;
+  --color-lavender: #DCD9F5;
+  --color-sage: #A6B5A5;
+  --color-hairline: #232B3A;
+
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-ivory);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--ink-ivory);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--accent-lavender);
+  color: var(--bg-obsidian);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.section-anchor {
+  scroll-margin-top: 84px;
+}
+
+.editorial-dark-canvas {
+  background-color: var(--bg-obsidian);
+  background-image: radial-gradient(rgba(244, 241, 234, 0.045) 1px, transparent 0);
+  background-size: 28px 28px;
+}

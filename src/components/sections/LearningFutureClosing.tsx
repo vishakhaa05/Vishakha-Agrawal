@@ -1,0 +1,261 @@
+"use client";
+
+import React, { useEffect, useState } from "react";
+import { ArrowUp, ArrowUpRight, Award, Check, Copy, Download, Mail } from "lucide-react";
+import {
+  ACHIEVEMENTS,
+  FUTURE_PILLARS,
+  SITE_META,
+} from "@/data/portfolio";
+import { ChapterHeader, MotionReveal } from "@/components/EditorialPrimitives";
+
+export function LearningSection() {
+  return (
+    <section
+      id="learning"
+      className="section-anchor border-t border-[#232B3A] bg-[#131822]/55 py-20 sm:py-24 lg:py-28"
+    >
+      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-12">
+        <ChapterHeader
+          number="08"
+          kicker="Achievements & Continuous Learning"
+          title={
+            <>
+              Programs, open source &amp;{" "}
+              <span className="font-serif-editorial font-normal italic text-[#DCD9F5]">
+                steady practice
+              </span>
+              .
+            </>
+          }
+          subtitle="Verified milestones and ongoing habits that keep fundamentals sharp."
+        />
+
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {ACHIEVEMENTS.map((item, idx) => (
+            <MotionReveal key={item.number} delay={idx * 0.05}>
+              <article className="flex h-full flex-col justify-between border border-[#232B3A] bg-[#131822] p-6 transition-colors duration-200 hover:border-[#DCD9F5]/40">
+                <div>
+                  <div className="flex items-center justify-between gap-3 border-b border-[#232B3A] pb-4">
+                    <span className="font-mono text-xs font-semibold text-[#98A2B3]">
+                      {item.number}
+                    </span>
+                    <span className="rounded-[2px] bg-[#A6B5A5]/20 px-2.5 py-0.5 text-[10px] font-semibold tracking-wider text-[#A6B5A5] uppercase">
+                      {item.category}
+                    </span>
+                  </div>
+
+                  <h3 className="font-display mt-5 text-xl font-semibold text-[#F4F1EA]">
+                    {item.title}
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-relaxed text-[#98A2B3]">
+                    {item.description}
+                  </p>
+                </div>
+
+                <div className="mt-6 flex items-center gap-2 border-t border-dashed border-[#232B3A] pt-4 text-[11px] text-[#98A2B3]">
+                  <Award className="h-3.5 w-3.5 shrink-0 text-[#A6B5A5]" />
+                  <span>{item.assetPlaceholder}</span>
+                </div>
+              </article>
+            </MotionReveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function BeyondSection() {
+  return (
+    <section
+      id="future"
+      className="section-anchor border-t border-[#232B3A] bg-[#0C0F14] py-20 sm:py-24 lg:py-28"
+    >
+      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-12">
+        <ChapterHeader
+          number="09"
+          kicker="Beyond the Current Version of Me"
+          title={
+            <>
+              Still learning. Still building.{" "}
+              <span className="font-serif-editorial font-normal italic text-[#DCD9F5]">
+                Still becoming
+              </span>
+              .
+            </>
+          }
+          subtitle="An honest look at where curiosity is pointing next—without exaggerated claims."
+        />
+
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
+          {FUTURE_PILLARS.map((pillar, idx) => (
+            <MotionReveal key={pillar.index} delay={idx * 0.08}>
+              <div className="h-full border-t-2 border-[#DCD9F5] bg-[#131822] p-6 sm:p-8">
+                <span className="font-mono text-xs font-semibold text-[#98A2B3]">
+                  {pillar.index}
+                </span>
+                <h3 className="font-display mt-3 text-xl font-semibold text-[#F4F1EA] sm:text-2xl">
+                  {pillar.title}
+                </h3>
+                <p className="mt-4 text-sm leading-[1.75] text-[#98A2B3] sm:text-base">
+                  {pillar.description}
+                </p>
+              </div>
+            </MotionReveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function ClosingSection() {
+  const [copied, setCopied] = useState(false);
+  const [resumeReady, setResumeReady] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    fetch(SITE_META.resumePath, { method: "HEAD" })
+      .then((res) => {
+        if (active && res.ok) setResumeReady(true);
+      })
+      .catch(() => {
+        if (active) setResumeReady(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(SITE_META.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Ignore clipboard failures
+    }
+  };
+
+  return (
+    <footer
+      id="contact"
+      className="section-anchor border-t border-[#232B3A] bg-[#07090D] pt-20 pb-12 text-[#F4F1EA] sm:pt-24 lg:pt-28"
+    >
+      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-12">
+        <div className="grid grid-cols-1 gap-12 border-b border-[#232B3A] pb-16 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <p className="text-xs font-semibold tracking-[0.14em] text-[#A6B5A5] uppercase">
+              10 / The Closing
+            </p>
+            <h2 className="font-display mt-4 text-3xl leading-[1.08] font-semibold tracking-[-0.025em] text-[#F4F1EA] sm:text-5xl">
+              Every idea starts somewhere.{" "}
+              <span className="font-serif-editorial font-normal italic text-[#DCD9F5]">
+                Here&apos;s where mine continue.
+              </span>
+            </h2>
+            <p className="mt-6 max-w-[54ch] text-sm leading-[1.75] text-[#98A2B3] sm:text-base">
+              Thank you for reading through this story in progress. If you are
+              hiring, collaborating on a product, or building thoughtful
+              software, I would love to connect.
+            </p>
+          </div>
+
+          <div className="space-y-4 lg:col-span-5">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <a
+                href={SITE_META.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex min-h-[48px] items-center justify-between border border-[#232B3A] bg-[#131822] px-4 py-3 text-sm font-medium text-[#F4F1EA] transition-colors hover:border-[#DCD9F5] hover:bg-[#19202D]"
+              >
+                <span>LinkedIn</span>
+                <ArrowUpRight className="h-4 w-4 text-[#DCD9F5]" />
+              </a>
+
+              <a
+                href={SITE_META.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex min-h-[48px] items-center justify-between border border-[#232B3A] bg-[#131822] px-4 py-3 text-sm font-medium text-[#F4F1EA] transition-colors hover:border-[#DCD9F5] hover:bg-[#19202D]"
+              >
+                <span>GitHub</span>
+                <ArrowUpRight className="h-4 w-4 text-[#DCD9F5]" />
+              </a>
+            </div>
+
+            <div className="flex items-center justify-between gap-2 border border-[#232B3A] bg-[#131822] px-4 py-3 text-sm text-[#F4F1EA]">
+              <a
+                href={`mailto:${SITE_META.email}`}
+                className="flex min-w-0 flex-1 items-center gap-2.5 truncate transition-colors hover:text-[#DCD9F5]"
+              >
+                <Mail className="h-4 w-4 shrink-0 text-[#A6B5A5]" />
+                <span className="truncate">{SITE_META.email}</span>
+              </a>
+              <button
+                type="button"
+                onClick={handleCopyEmail}
+                aria-label="Copy email address"
+                className="inline-flex shrink-0 items-center gap-1.5 border border-[#232B3A] bg-[#19202D] px-2.5 py-1 text-[11px] font-medium text-[#98A2B3] transition-colors hover:border-[#DCD9F5] hover:text-[#F4F1EA]"
+              >
+                {copied ? (
+                  <>
+                    <Check className="h-3 w-3 text-[#A6B5A5]" />
+                    <span className="text-[#A6B5A5]">Copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy className="h-3 w-3" />
+                    <span>Copy</span>
+                  </>
+                )}
+              </button>
+            </div>
+
+            {resumeReady ? (
+              <a
+                href={SITE_META.resumePath}
+                download="Vishakha_Agrawal_Resume.pdf"
+                className="flex min-h-[48px] items-center justify-between border border-[#232B3A] bg-[#131822] px-4 py-3 text-sm font-medium text-[#F4F1EA] transition-colors hover:border-[#DCD9F5] hover:bg-[#19202D]"
+              >
+                <span className="flex items-center gap-2.5">
+                  <Download className="h-4 w-4 shrink-0 text-[#DCD9F5]" />
+                  <span>Download Resume (PDF)</span>
+                </span>
+                <ArrowUpRight className="h-4 w-4 text-[#DCD9F5]" />
+              </a>
+            ) : (
+              <div className="border border-dashed border-[#232B3A] bg-[#131822]/60 px-4 py-3.5 text-xs text-[#98A2B3]">
+                <div className="flex items-center gap-2.5">
+                  <Download className="h-4 w-4 shrink-0 text-[#DCD9F5]" />
+                  <span>
+                    Resume slot: place your file at{" "}
+                    <code className="text-[#DCD9F5]">public{SITE_META.resumePath}</code>
+                  </span>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Bottom Utility Row */}
+        <div className="flex flex-col items-start justify-between gap-4 pt-8 text-xs text-[#98A2B3] sm:flex-row sm:items-center">
+          <p>
+            © 2026 {SITE_META.name}. The Making of a Builder — A story in
+            progress.
+          </p>
+
+          <a
+            href="#top"
+            className="inline-flex min-h-[40px] items-center gap-2 text-xs font-semibold tracking-wider text-[#F4F1EA] uppercase transition-colors hover:text-[#DCD9F5]"
+          >
+            <span>Back to top</span>
+            <ArrowUp className="h-3.5 w-3.5" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  );
+}
