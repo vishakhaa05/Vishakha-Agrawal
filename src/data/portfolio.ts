@@ -68,6 +68,12 @@ export interface AchievementItem {
   category: string;
   description: string;
   assetPlaceholder: string;
+  /** Optional LinkedIn post, certificate, or coding profile link */
+  credentialUrl?: string;
+  /** Optional custom button label (defaults to "View LinkedIn Post" or "View Link") */
+  credentialLabel?: string;
+  /** Optional certificate image path in /public/images/certificates/ */
+  certificateImagePath?: string;
 }
 
 export const SITE_META = {
@@ -219,14 +225,14 @@ export const EXPERIENCES: ExperienceItem[] = [
     context:
       "Worked as a freelancer under the guidance of an experienced professional freelancer—bridging independent learning with real client expectations, including building the Shree Ambika Beauty Parlour web application.",
     technologies: [
-      "[Placeholder: Technologies used in guided freelance deliverables]",
+      "MERN Stack (MongoDB, Express.js, React.js, Node.js), JavaScript, REST APIs, HTML, CSS, Git & GitHub.",
     ],
     responsibilities: [
       "Built and deployed the Shree Ambika Beauty Parlour client website (parlour-neon.vercel.app/my-bookings)",
-      "[Placeholder: Additional client requirements and deliverables under senior mentorship]",
+      "Collaborated under senior mentorship to implement client requirements, refine website functionality, and deliver responsive UI improvements.",
     ],
     outcomes: [
-      "[Placeholder: Practical lessons learned in client communication, scoping, and delivery]",
+      "Gained practical experience in understanding client requirements, communicating feedback, managing revisions, and delivering project updates.",
     ],
     hasPlaceholders: true,
   },
@@ -251,14 +257,14 @@ export const PROJECTS: ProjectItem[] = [
     purpose:
       "Built to practice and demonstrate a complete end-to-end online store experience—connecting a responsive storefront with protected backend product and cart endpoints.",
     contribution:
-      "[Placeholder: Specific breakdown of Vishakha's architecture decisions and UI/API ownership to be confirmed]",
+      "Developed React-based frontend components, integrated REST APIs, and implemented backend functionality for product management, user authentication, and shopping cart operations using the MERN stack.",
     features: [
       "Category-based product browsing and responsive storefront views",
       "Shopping cart to checkout user flow",
       "JSON Web Token (JWT) protected API routes and product management functionality",
     ],
     challenges:
-      "[Placeholder: Key technical challenges solved in state synchronization, API protection, or deployment — to be supplied by Vishakha]",
+      "Worked on connecting frontend and backend workflows, managing application state, handling authenticated API requests, and resolving deployment and integration issues.",
     architectureSteps: [
       { label: "Client UI", detail: "React.js storefront & cart state" },
       { label: "API Layer", detail: "Express.js REST endpoints + JWT guard" },
@@ -276,22 +282,22 @@ export const PROJECTS: ProjectItem[] = [
       "A security-focused MERN authentication system featuring password hashing, JWT sessions, and email OTP verification.",
     liveUrl: "https://auth-app-z8d2.vercel.app/",
     repoUrl: "https://github.com/vishakhaa05/Auth_App",
-    screenshotPath: "/images/auth-app.png",
+    screenshotPath: "/images/auth-system.jpg",
     screenshotPlaceholderLabel:
-      "Save your Auth App screenshot at public/images/auth-app.png (or update screenshotPath in src/data/portfolio.ts).",
+      "Save your Auth App screenshot at public/images/auth-system.jpg (or update screenshotPath in src/data/portfolio.ts).",
     role: "Full Stack Developer",
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "bcryptjs"],
     purpose:
       "Reflects a Cyber Security Honors focus applied directly to web engineering—treating authentication as a deliberate, multi-step security pipeline rather than an afterthought.",
     contribution:
-      "[Placeholder: Vishakha's specific design and testing notes for the registration and verification flow]",
+      "Developed the MERN-based authentication flow, implementing JWT-based authorization, bcryptjs password hashing, and email OTP verification using Mailtrap.",
     features: [
       "Secure signup and login workflows backed by bcryptjs password hashing",
       "JWT-based session handling across protected routes",
       "Email OTP verification layer during account registration",
     ],
     challenges:
-      "[Placeholder: Edge cases handled in token expiration, OTP validation, or email delivery — to be supplied by Vishakha]",
+      "Handled authentication workflows, password security, OTP verification, and frontend-backend integration to create a reliable signup and login experience.",
     architectureSteps: [
       { label: "Register", detail: "Hash password with bcryptjs" },
       { label: "Verify", detail: "Issue & validate Email OTP" },
@@ -306,24 +312,23 @@ export const PROJECTS: ProjectItem[] = [
     tier: "supporting",
     status: "Live",
     oneLiner:
-      "A live client freelance web application built for Shree Ambika Beauty Parlour, featuring appointment and booking management views.",
+      "A full-stack MERN client freelance web application built for Shree Ambika Beauty Parlour, featuring appointment and booking management views.",
     liveUrl: "https://parlour-neon.vercel.app/my-bookings",
-    screenshotPath: "/images/projects/shree-ambika-parlour.png",
+    screenshotPath: "/images/ambikaparlour.jpg",
     screenshotPlaceholderLabel:
-      "Save your Shree Ambika Beauty Parlour screenshot at public/images/projects/shree-ambika-parlour.png (or update screenshotPath in src/data/portfolio.ts).",
+      "Save your Shree Ambika Beauty Parlour screenshot at public/images/ambikaparlour.jpg (or update screenshotPath in src/data/portfolio.ts).",
     role: "Freelance Web Developer (Client Project)",
-    stack: ["[Tech Stack Placeholder — To be confirmed by Vishakha]"],
+    stack: ["MongoDB", "Express.js", "React.js", "Node.js"],
     purpose:
       "Built as a freelancing client project for Shree Ambika Beauty Parlour to give customers an accessible online booking and my-bookings experience.",
     contribution:
-      "[Placeholder: Specific frontend/backend features and client feedback iterations handled by Vishakha]",
+      "Developed responsive website interfaces, implemented booking-related functionality, and refined UI components based on client requirements and feedback.",
     features: [
       "Client-facing Shree Ambika Beauty Parlour web application deployed on Vercel",
       "Customer booking lookup / My Bookings view (/my-bookings)",
-      "[Placeholder: Additional verified client features to be listed by Vishakha]",
     ],
     challenges:
-      "[Placeholder: Key client requirements or technical challenges solved during delivery]",
+      "Translated client requirements into practical features, refined the booking experience, and addressed UI and functionality issues during development and deployment.",
     hasPlaceholders: true,
   },
   {
@@ -331,25 +336,28 @@ export const PROJECTS: ProjectItem[] = [
     number: "04",
     title: "Admin Dashboard",
     tier: "supporting",
-    status: "Repository",
+    status: "Live",
     oneLiner:
-      "A JavaScript-based administrative dashboard interface designed for structured data oversight.",
+      "A React.js administrative dashboard interface designed for structured data oversight.",
+    liveUrl: "https://admin-dashboard-w6ke.vercel.app/",
     repoUrl: "https://github.com/vishakhaa05/Admin-Dashboard",
-    screenshotPath: "/images/projects/admin-dashboard.png",
+    screenshotPath: "/images/admindashboard.jpg",
     screenshotPlaceholderLabel:
-      "Save your Admin Dashboard screenshot at public/images/projects/admin-dashboard.png (or update screenshotPath in src/data/portfolio.ts).",
+      "Save your Admin Dashboard screenshot at public/images/admindashboard.jpg (or update screenshotPath in src/data/portfolio.ts).",
     role: "Frontend Developer",
-    stack: ["JavaScript", "HTML / CSS"],
+    stack: ["React.js", "JavaScript", "CSS"],
     purpose:
-      "[Placeholder: Administrative workflow context — to be confirmed by Vishakha]",
+      "Created a structured dashboard interface to organize administrative information and present key details in a clear, accessible format.",
     contribution:
-      "[Placeholder: Dashboard views and component structure details]",
+      "Developed the dashboard UI using React.js, organized reusable components, and structured different sections for a consistent user experience.",
     features: [
-      "Structured dashboard UI layout built in JavaScript",
-      "[Placeholder: Confirmed widgets/views to be listed by Vishakha]",
+      "Structured dashboard UI layout built with React.js",
+      "Reusable and organized UI components.",
+      "Clear section-based layout for information presentation.",
+      "Consistent styling and visual hierarchy across dashboard sections."
     ],
     challenges:
-      "[Placeholder: Data presentation and layout hierarchy notes]",
+      "Focused on maintaining a clear layout hierarchy, organizing dashboard components, and presenting information in an intuitive and user-friendly way.",
     hasPlaceholders: true,
   },
 ];
@@ -439,7 +447,9 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Community & Cloud",
     description:
       "Participated in the Google Cloud Arcade 2025 Facilitator Program, engaging with cloud fundamentals and developer community learning.",
-    assetPlaceholder: "[Badge / Certificate image placeholder]",
+    assetPlaceholder: "Google Cloud Arcade 2025",
+    credentialUrl:
+      "https://www.linkedin.com/feed/update/urn:li:activity:7382831878082441216/",
   },
   {
     number: "02",
@@ -447,15 +457,17 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Open Source",
     description:
       "Contributed during Hacktoberfest 2025, practicing open-source collaboration, pull requests, and shared codebases.",
-    assetPlaceholder: "[Hacktoberfest 2025 badge placeholder]",
+    assetPlaceholder: "Hacktoberfest 2025",
+    credentialUrl: "https://lnkd.in/p/gURmVMJh",
   },
   {
     number: "03",
     title: "Full Stack Development Bootcamp",
     category: "Structured Training",
     description:
-      "Completed structured full-stack development training reinforcing end-to-end web architecture and deployment practices.",
-    assetPlaceholder: "[Bootcamp certificate placeholder]",
+      "Completed The Complete Full-Stack Web Development Bootcamp on Udemy (July 31, 2025 · 61.5 hours), reinforcing end-to-end web architecture and deployment practices.",
+    assetPlaceholder: "Udemy · Certificate of Completion",
+    certificateImagePath: "/images/certificates/udemy-certificate.jpg",
   },
   {
     number: "04",
