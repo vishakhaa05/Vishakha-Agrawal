@@ -243,9 +243,9 @@ export const PROJECTS: ProjectItem[] = [
       "A full-stack MERN e-commerce storefront designed around category browsing, cart flow, and JWT-protected API routes.",
     liveUrl: "https://e-commerce-platform-h6s3.vercel.app/",
     repoUrl: "https://github.com/vishakhaa05/e-commerce_platform",
-    screenshotPath: "/images/projects/bigmarket.png",
+    screenshotPath: "/images/bigmarket.jpg",
     screenshotPlaceholderLabel:
-      "Save your BigMarket screenshot at public/images/projects/bigmarket.png (or update screenshotPath in src/data/portfolio.ts).",
+      "Save your BigMarket screenshot at public/images/bigmarket.jpg (or update screenshotPath in src/data/portfolio.ts).",
     role: "Full Stack Developer",
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
     purpose:
