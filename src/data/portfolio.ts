@@ -121,13 +121,13 @@ export const PERSON_CHAPTERS = [
   {
     code: "CHAPTER 02.B",
     promptTitle: "What I enjoy building & creative interests",
-    body: "[PLACEHOLDER — Personal note on the kinds of interfaces, systems, and ideas Vishakha enjoys bringing to life, alongside her creative interests outside code.]",
+    body: "I enjoy turning ideas into practical applications, especially projects that bring together thoughtful design and meaningful functionality. From building responsive interfaces with React to developing backend systems, APIs, and database-driven applications, I like understanding how every part connects. I particularly enjoy exploring new technologies, improving user experiences, and finding better ways to solve everyday problems through software. For me, building something is not just about making it work; it is about making it useful, intuitive, and reliable.",
     annotation: "Curiosity beyond syntax",
   },
   {
     code: "CHAPTER 02.C",
     promptTitle: "What motivates me & what's next",
-    body: "[PLACEHOLDER — What Vishakha finds most compelling about modern technology, how she approaches growth, and the areas she wants to explore further.]",
+    body: "What motivates me most is the opportunity to keep learning while creating things that have a real purpose. Every project introduces a new challenge, whether it is understanding a complex workflow, improving application performance, or creating a smoother user experience. Through my freelance experience and current professional journey at Equipped Analytics, I have learned the value of collaboration, practical problem-solving, and continuous improvement. Looking ahead, I want to grow as a Full Stack Developer, work on meaningful products, explore emerging technologies, and become an engineer who can turn ideas into reliable solutions.",
     annotation: "Still asking questions",
   },
 ];
@@ -198,14 +198,14 @@ export const EXPERIENCES: ExperienceItem[] = [
     context:
       "Working in a professional engineering environment to contribute to frontend application development.",
     technologies: [
-      "[Verified Tech Stack Placeholder — e.g., React, JavaScript, etc. pending Vishakha's confirmation]",
+      "React, JavaScript, etc. pending Vishakha's confirmation",
     ],
     responsibilities: [
-      "[Placeholder: Verified day-to-day engineering responsibilities to be supplied by Vishakha]",
-      "[Placeholder: Specific modules or features contributed to during the internship]",
+      "Worked on frontend development tasks using React.js and JavaScript to build and improve user interfaces.",
+      "Developed and refined UI components using Material UI (MUI), focusing on responsive layouts and usability.",
     ],
     outcomes: [
-      "[Placeholder: Key technical challenges navigated and learning outcomes at Equipped Analytics]",
+      "Gained practical experience in debugging frontend issues and identifying the root causes of unexpected UI behaviour.",
     ],
     hasPlaceholders: true,
   },
@@ -215,7 +215,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     title: "Guided Freelance Development",
     organization: "Independent / Guided by Senior Freelancer",
     role: "Freelance Web Developer (Guided)",
-    duration: "[Duration Placeholder]",
+    duration: "Aug 2025 – Apr 2026",
     context:
       "Worked as a freelancer under the guidance of an experienced professional freelancer—bridging independent learning with real client expectations, including building the Shree Ambika Beauty Parlour web application.",
     technologies: [
