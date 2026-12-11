@@ -76,7 +76,7 @@ export const SITE_META = {
   conceptTitle: "The Making of a Builder",
   centralStatement: "Curiosity became code. Code became creation.",
   subStatement: "A story in progress.",
-  statusBadge: "Full Stack Development Intern @ Equipped Analytics",
+  statusBadge: "Frontend Developer Intern @ Equipped Analytics",
   githubUrl: "https://github.com/vishakhaa05",
   linkedinUrl: "https://www.linkedin.com/in/vishakhaagrawal0508",
   email: "vishakhaagrawal0508@gmail.com",
@@ -171,10 +171,10 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
   },
   {
     number: "05",
-    title: "Full Stack Development Internship at Equipped Analytics",
+    title: "Frontend Developer Internship at Equipped Analytics",
     timeframe: "Approx. 4 months (as of December 2026)",
     summary:
-      "Transitioned into a structured engineering team environment as a Full Stack Development Intern, applying full-stack fundamentals to real workflows.",
+      "Transitioned into a structured engineering team environment as a Frontend Developer Intern, applying frontend engineering fundamentals to real workflows.",
     tag: "Professional Experience",
   },
   {
@@ -193,12 +193,12 @@ export const EXPERIENCES: ExperienceItem[] = [
     chapterCode: "EXPERIENCE 01 — CURRENT ROLE",
     title: "Equipped Analytics",
     organization: "Equipped Analytics",
-    role: "Full Stack Development Intern",
+    role: "Frontend Developer Intern",
     duration: "Approx. 4 months (as of December 2026)",
     context:
-      "Working in a professional engineering environment to contribute across full-stack application development.",
+      "Working in a professional engineering environment to contribute to frontend application development.",
     technologies: [
-      "[Verified Tech Stack Placeholder — e.g., React, Node.js, etc. pending Vishakha's confirmation]",
+      "[Verified Tech Stack Placeholder — e.g., React, JavaScript, etc. pending Vishakha's confirmation]",
     ],
     responsibilities: [
       "[Placeholder: Verified day-to-day engineering responsibilities to be supplied by Vishakha]",
