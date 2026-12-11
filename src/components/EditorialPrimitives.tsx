@@ -258,7 +258,11 @@ export function BrowserFrame({
       </div>
 
       {/* Viewport surface */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#131822]">
+      <div
+        className={`relative w-full overflow-hidden bg-[#0C0F14] ${
+          showScreenshot ? "" : "aspect-[16/10]"
+        }`}
+      >
         {showScreenshot ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
@@ -267,7 +271,7 @@ export function BrowserFrame({
             src={screenshotPath}
             alt={`${title} application screenshot`}
             onError={() => setImgError(true)}
-            className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.015]"
+            className="block h-auto max-h-[480px] w-full object-contain transition-transform duration-700 ease-out group-hover:scale-[1.01]"
           />
         ) : (
           <div className="flex h-full w-full flex-col justify-between bg-gradient-to-br from-[#131822] via-[#0C0F14] to-[#19202D] p-6 sm:p-8">

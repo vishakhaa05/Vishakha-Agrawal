@@ -127,7 +127,7 @@ export const PERSON_CHAPTERS = [
   {
     code: "CHAPTER 02.C",
     promptTitle: "What motivates me & what's next",
-    body: "What motivates me most is the opportunity to keep learning while creating things that have a real purpose. Every project introduces a new challenge, whether it is understanding a complex workflow, improving application performance, or creating a smoother user experience. Through my freelance experience and current professional journey at Equipped Analytics, I have learned the value of collaboration, practical problem-solving, and continuous improvement. Looking ahead, I want to grow as a Full Stack Developer, work on meaningful products, explore emerging technologies, and become an engineer who can turn ideas into reliable solutions.",
+    body: "I am motivated by learning, solving real-world problems, and building things that make a difference. Every project helps me grow, explore new technologies, and improve my skills. My goal is to become a well-rounded Full Stack Developer who builds meaningful, reliable, and user-friendly applications.",
     annotation: "Still asking questions",
   },
 ];
@@ -276,9 +276,9 @@ export const PROJECTS: ProjectItem[] = [
       "A security-focused MERN authentication system featuring password hashing, JWT sessions, and email OTP verification.",
     liveUrl: "https://auth-app-z8d2.vercel.app/",
     repoUrl: "https://github.com/vishakhaa05/Auth_App",
-    screenshotPath: "/images/projects/auth-app.png",
+    screenshotPath: "/images/auth-app.png",
     screenshotPlaceholderLabel:
-      "Save your Auth App screenshot at public/images/projects/auth-app.png (or update screenshotPath in src/data/portfolio.ts).",
+      "Save your Auth App screenshot at public/images/auth-app.png (or update screenshotPath in src/data/portfolio.ts).",
     role: "Full Stack Developer",
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "bcryptjs"],
     purpose:
