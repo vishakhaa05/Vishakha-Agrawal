@@ -361,6 +361,33 @@ export const PROJECTS: ProjectItem[] = [
       "Focused on maintaining a clear layout hierarchy, organizing dashboard components, and presenting information in an intuitive and user-friendly way.",
     hasPlaceholders: true,
   },
+  {
+    id: "mern-chat-app",
+    number: "05",
+    title: "MERN Chat App",
+    tier: "supporting",
+    status: "Live",
+    oneLiner:
+      "A real-time messaging application where users can create an account, log in, and chat with other users instantly.",
+    liveUrl: "https://mern-chat-app-teal-pi.vercel.app/login",
+    screenshotPath: "/images/Chat-App.jpg",
+    screenshotPlaceholderLabel:
+      "Save your MERN Chat App screenshot at public/images/Chat-App.jpg (or update screenshotPath in src/data/portfolio.ts).",
+    role: "Full Stack Developer",
+    stack: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    purpose:
+      "Built to learn how real-time communication works between a React frontend and a Node.js backend, and how to store and manage chat data in MongoDB.",
+    contribution:
+      "Developed reusable UI components, integrated APIs, and worked on connecting frontend and backend functionality.",
+    features: [
+      "Account creation and user login flow",
+      "Real-time instant messaging between users",
+      "Chat data stored and managed in MongoDB",
+    ],
+    challenges:
+      "Resolved API integration issues, managed application data flow, and improved overall application reliability.",
+    hasPlaceholders: false,
+  },
 ];
 
 export const PROCESS_STAGES: ProcessStage[] = [
