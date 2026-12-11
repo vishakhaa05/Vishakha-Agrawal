@@ -314,6 +314,7 @@ export const PROJECTS: ProjectItem[] = [
     oneLiner:
       "A full-stack MERN client freelance web application built for Shree Ambika Beauty Parlour, featuring appointment and booking management views.",
     liveUrl: "https://parlour-neon.vercel.app/my-bookings",
+    repoUrl: "https://github.com/vishakhaa05/parlour",
     screenshotPath: "/images/ambikaparlour.jpg",
     screenshotPlaceholderLabel:
       "Save your Shree Ambika Beauty Parlour screenshot at public/images/ambikaparlour.jpg (or update screenshotPath in src/data/portfolio.ts).",
@@ -475,7 +476,9 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Core Engineering",
     description:
       "Ongoing practice in data structures, algorithms, and problem-solving to strengthen algorithmic thinking alongside product building.",
-    assetPlaceholder: "[Optional verified profile link placeholder]",
+    assetPlaceholder: "LeetCode Profile",
+    credentialUrl: "https://leetcode.com/u/Vishakha0508/",
+    credentialLabel: "View LeetCode Profile",
   },
   {
     number: "05",
@@ -483,7 +486,9 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Continuous Growth",
     description:
       "Continuous self-directed study across modern JavaScript ecosystems, Cyber Security concepts, debugging practices, and AI integration.",
-    assetPlaceholder: "[Additional verified certificates placeholder]",
+    assetPlaceholder: "LinkedIn Profile & Certifications",
+    credentialUrl: "https://www.linkedin.com/in/vishakhaagrawal0508/",
+    credentialLabel: "View LinkedIn Profile",
   },
 ];
 

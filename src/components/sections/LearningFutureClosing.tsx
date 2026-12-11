@@ -51,25 +51,17 @@ export function LearningSection() {
                       setPreviewCert(item);
                     }
                   }}
-                  aria-label={`${item.title} — hover for details, click to enlarge certificate`}
-                  className="group relative flex h-full min-h-[280px] cursor-pointer flex-col justify-between overflow-hidden border border-[#232B3A] bg-[#131822] transition-colors duration-300 hover:border-[#DCD9F5]/60 focus:outline-none focus-visible:border-[#DCD9F5]"
+                  aria-label={`${item.title} — hover to view certificate, click to enlarge`}
+                  className="group relative flex h-full cursor-pointer flex-col justify-between overflow-hidden border border-[#232B3A] bg-[#131822] p-6 transition-colors duration-300 hover:border-[#DCD9F5]/60 focus:outline-none focus-visible:border-[#DCD9F5]"
                 >
-                  {/* Full-bleed Certificate Background */}
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={item.certificateImagePath}
-                    alt={`${item.title} certificate`}
-                    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-
-                  {/* Translucent Black Hover Overlay (Text Hidden Until Hover/Focus) */}
-                  <div className="relative z-10 flex h-full flex-col justify-between bg-[#07090D]/82 p-6 opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:opacity-100 group-focus:opacity-100 group-focus-within:opacity-100">
+                  {/* Default Card Text (Same as Other Cards, Fades Out on Hover) */}
+                  <div className="flex h-full flex-col justify-between transition-opacity duration-300 group-hover:opacity-0 group-focus-within:opacity-0">
                     <div>
-                      <div className="flex items-center justify-between gap-3 border-b border-white/15 pb-4">
-                        <span className="font-mono text-xs font-semibold text-[#F4F1EA]">
+                      <div className="flex items-center justify-between gap-3 border-b border-[#232B3A] pb-4">
+                        <span className="font-mono text-xs font-semibold text-[#98A2B3]">
                           {item.number}
                         </span>
-                        <span className="rounded-[2px] bg-[#A6B5A5]/25 px-2.5 py-0.5 text-[10px] font-semibold tracking-wider text-[#A6B5A5] uppercase">
+                        <span className="rounded-[2px] bg-[#A6B5A5]/20 px-2.5 py-0.5 text-[10px] font-semibold tracking-wider text-[#A6B5A5] uppercase">
                           {item.category}
                         </span>
                       </div>
@@ -78,21 +70,28 @@ export function LearningSection() {
                         {item.title}
                       </h3>
 
-                      <p className="mt-3 text-sm leading-relaxed text-[#F4F1EA]/85">
+                      <p className="mt-3 text-sm leading-relaxed text-[#98A2B3]">
                         {item.description}
                       </p>
                     </div>
 
-                    <div className="mt-6 flex items-center justify-between gap-2 border-t border-dashed border-white/20 pt-4 text-[11px] text-[#F4F1EA]/85">
+                    <div className="mt-6 flex items-center justify-between gap-2 border-t border-dashed border-[#232B3A] pt-4 text-[11px] text-[#98A2B3]">
                       <span className="flex items-center gap-2">
                         <Award className="h-3.5 w-3.5 shrink-0 text-[#A6B5A5]" />
                         <span>{item.assetPlaceholder}</span>
                       </span>
-                      <span className="inline-flex items-center gap-1 font-semibold text-[#DCD9F5]">
-                        <span>Enlarge</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </span>
+                      <span className="text-[#DCD9F5]">Hover to view</span>
                     </div>
+                  </div>
+
+                  {/* Certificate Image Revealed Only on Hover / Focus */}
+                  <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-[#0C0F14] p-2 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={item.certificateImagePath}
+                      alt={`${item.title} certificate`}
+                      className="h-full w-full object-contain"
+                    />
                   </div>
                 </article>
               ) : (
