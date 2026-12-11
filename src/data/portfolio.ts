@@ -84,7 +84,7 @@ export const SITE_META = {
    * Drop your resume PDF at /public/resume.pdf
    * or update resumePath below to match your filename.
    */
-  resumePath: "/resume.pdf",
+  resumePath: "/Vishakha_Agrawal_Resume.pdf",
 };
 
 /**

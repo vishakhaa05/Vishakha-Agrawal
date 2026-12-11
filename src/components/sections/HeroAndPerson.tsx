@@ -132,6 +132,13 @@ export function HeroSection() {
                 >
                   LinkedIn <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
+                <a
+                  href={SITE_META.resumePath}
+                  download="Vishakha_Agrawal_Resume.pdf"
+                  className="inline-flex items-center gap-1 underline decoration-[#A6B5A5]/60 underline-offset-4 transition-colors hover:text-[#A6B5A5] hover:decoration-[#A6B5A5]"
+                >
+                  Resume <ArrowDown className="h-3.5 w-3.5" />
+                </a>
               </div>
             </motion.div>
 

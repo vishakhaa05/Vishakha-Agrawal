@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { ArrowUp, ArrowUpRight, Award, Check, Copy, Download, Mail } from "lucide-react";
 import {
   ACHIEVEMENTS,
@@ -113,21 +113,6 @@ export function BeyondSection() {
 
 export function ClosingSection() {
   const [copied, setCopied] = useState(false);
-  const [resumeReady, setResumeReady] = useState(false);
-
-  useEffect(() => {
-    let active = true;
-    fetch(SITE_META.resumePath, { method: "HEAD" })
-      .then((res) => {
-        if (active && res.ok) setResumeReady(true);
-      })
-      .catch(() => {
-        if (active) setResumeReady(false);
-      });
-    return () => {
-      active = false;
-    };
-  }, []);
 
   const handleCopyEmail = async () => {
     try {
@@ -214,29 +199,17 @@ export function ClosingSection() {
               </button>
             </div>
 
-            {resumeReady ? (
-              <a
-                href={SITE_META.resumePath}
-                download="Vishakha_Agrawal_Resume.pdf"
-                className="flex min-h-[48px] items-center justify-between border border-[#232B3A] bg-[#131822] px-4 py-3 text-sm font-medium text-[#F4F1EA] transition-colors hover:border-[#DCD9F5] hover:bg-[#19202D]"
-              >
-                <span className="flex items-center gap-2.5">
-                  <Download className="h-4 w-4 shrink-0 text-[#DCD9F5]" />
-                  <span>Download Resume (PDF)</span>
-                </span>
-                <ArrowUpRight className="h-4 w-4 text-[#DCD9F5]" />
-              </a>
-            ) : (
-              <div className="border border-dashed border-[#232B3A] bg-[#131822]/60 px-4 py-3.5 text-xs text-[#98A2B3]">
-                <div className="flex items-center gap-2.5">
-                  <Download className="h-4 w-4 shrink-0 text-[#DCD9F5]" />
-                  <span>
-                    Resume slot: place your file at{" "}
-                    <code className="text-[#DCD9F5]">public{SITE_META.resumePath}</code>
-                  </span>
-                </div>
-              </div>
-            )}
+            <a
+              href={SITE_META.resumePath}
+              download="Vishakha_Agrawal_Resume.pdf"
+              className="flex min-h-[48px] items-center justify-between border border-[#232B3A] bg-[#131822] px-4 py-3 text-sm font-medium text-[#F4F1EA] transition-colors hover:border-[#DCD9F5] hover:bg-[#19202D]"
+            >
+              <span className="flex items-center gap-2.5">
+                <Download className="h-4 w-4 shrink-0 text-[#DCD9F5]" />
+                <span>Download Resume (PDF)</span>
+              </span>
+              <ArrowUpRight className="h-4 w-4 text-[#DCD9F5]" />
+            </a>
           </div>
         </div>
 
