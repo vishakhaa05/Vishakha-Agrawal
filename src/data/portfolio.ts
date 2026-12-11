@@ -182,7 +182,7 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
     title: "Full-Stack & AI-Integrated Applications",
     timeframe: "Present & Ongoing",
     summary:
-      "Expanding into TypeScript, Next.js, Docker, and AI-integrated products such as TaxGenie while continuously refining architectural thinking.",
+      "Expanding into TypeScript, Next.js, and AI-integrated products while continuously refining architectural thinking.",
     tag: "Current Chapter",
   },
 ];
@@ -300,38 +300,8 @@ export const PROJECTS: ProjectItem[] = [
     hasPlaceholders: true,
   },
   {
-    id: "taxgenie",
-    number: "03",
-    title: "TaxGenie",
-    tier: "primary",
-    status: "In Development",
-    oneLiner:
-      "An evolving AI-powered financial management platform—starting from a responsive React dynamic tax calculator foundation.",
-    repoUrl: "https://github.com/vishakhaa05/TaxGenie",
-    screenshotPath: "/images/projects/taxgenie.png",
-    screenshotPlaceholderLabel:
-      "Save your TaxGenie screenshot at public/images/projects/taxgenie.png (or update screenshotPath in src/data/portfolio.ts).",
-    role: "Creator & Full Stack Developer",
-    stack: ["React.js", "AI Integrations (In Progress)"],
-    purpose:
-      "Built to demystify personal tax and financial planning through real-time interactive calculations and upcoming AI-assisted financial guidance.",
-    contribution:
-      "Currently building out the core interactive calculation engine in React.js while designing the broader AI-powered financial management roadmap.",
-    features: [
-      "Current codebase: Dynamic React.js tax calculation forms with instant real-time output updates",
-      "In development: Broader AI-powered financial management workflows and insights",
-    ],
-    challenges:
-      "[Placeholder: Current architectural explorations while transitioning from calculator MVP to AI-assisted financial platform]",
-    architectureSteps: [
-      { label: "Implemented", detail: "Reactive React.js tax calculation UI" },
-      { label: "In Progress", detail: "AI integration & financial management layer" },
-    ],
-    hasPlaceholders: true,
-  },
-  {
     id: "shree-ambika-parlour",
-    number: "04",
+    number: "03",
     title: "Shree Ambika Beauty Parlour",
     tier: "supporting",
     status: "Live",
@@ -358,7 +328,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "admin-dashboard",
-    number: "05",
+    number: "04",
     title: "Admin Dashboard",
     tier: "supporting",
     status: "Repository",
@@ -450,7 +420,7 @@ export const TOOLKIT_CATEGORIES: ToolkitCategory[] = [
   },
   {
     category: "Tools",
-    items: ["Git", "GitHub", "Postman", "VS Code"],
+    items: ["Git", "GitHub", "Postman", "VS Code", "Debugging"],
   },
   {
     category: "Deployment",
@@ -458,7 +428,7 @@ export const TOOLKIT_CATEGORIES: ToolkitCategory[] = [
   },
   {
     category: "Additional & Explored",
-    items: ["Cloudinary", "Firebase", "Socket.IO", "Docker", "AI Integrations"],
+    items: ["Cloudinary", "Socket.IO", "AI Integrations"],
   },
 ];
 
@@ -500,7 +470,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     title: "Technical Learning & Certifications",
     category: "Continuous Growth",
     description:
-      "Continuous self-directed study across modern JavaScript ecosystems, Cyber Security concepts, containerization, and AI integration.",
+      "Continuous self-directed study across modern JavaScript ecosystems, Cyber Security concepts, debugging practices, and AI integration.",
     assetPlaceholder: "[Additional verified certificates placeholder]",
   },
 ];
@@ -510,18 +480,18 @@ export const FUTURE_PILLARS = [
     index: "01",
     title: "Technologies I Want to Explore",
     description:
-      "Deepening my work with AI-integrated workflows, containerized deployments with Docker, real-time systems, and full-stack Next.js architectures.",
+      "Deepening my work with AI-integrated workflows, real-time systems, and full-stack Next.js architectures.",
   },
   {
     index: "02",
     title: "Products & Problems Worth Solving",
     description:
-      "Building practical, human-friendly tools like TaxGenie—where thoughtful software simplifies complex everyday decisions.",
+      "Building practical, human-friendly digital tools where thoughtful software simplifies complex everyday decisions.",
   },
   {
     index: "03",
     title: "Long-Term Direction",
     description:
-      "[PLACEHOLDER — Vishakha's personal note on the kind of engineering team, product problems, and long-term craft she aspires toward.]",
+      "Building thoughtful, user-focused applications that turn complex problems into simple digital experiences.",
   },
 ];

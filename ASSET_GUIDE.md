@@ -11,7 +11,6 @@ Simply drop your image files into `public/images/` using these exact filenames:
 - **Project Screenshots (Section 05):**
   - `public/images/projects/bigmarket.png`
   - `public/images/projects/auth-app.png`
-  - `public/images/projects/taxgenie.png`
   - `public/images/projects/shree-ambika-parlour.png`
   - `public/images/projects/admin-dashboard.png`
 
