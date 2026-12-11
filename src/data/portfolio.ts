@@ -115,7 +115,7 @@ export const PERSON_CHAPTERS = [
   {
     code: "CHAPTER 02.A",
     promptTitle: "What sparked the curiosity",
-    body: "[PLACEHOLDER — Vishakha's personal story on what first sparked her interest in technology and problem-solving. Ready for her own words without invented childhood anecdotes.]",
+    body: "My journey into technology started with learning how things work beyond what we see on the screen. Studying Computer Science introduced me to programming, but building things made that interest more meaningful. I became curious about how a simple idea could turn into a working application, how different technologies communicate, and how thoughtful problem-solving could create something useful. That curiosity gradually grew into an interest in web development and building complete digital experiences.",
     annotation: "Notes from the beginning",
   },
   {
